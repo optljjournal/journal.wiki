@@ -7,7 +7,7 @@ Innovations in optical fiber technology are revolutionizing world communications
 
 This journal will give significant developments and in-depth surveys in the fields of fiber andintegrated optics. This journal will be unique in bridging the major disciplines relevant to optical fibers and electro-optical devices. This results in a balanced presentation of basic research, system applications and economics. For more than a decade, Fiber and Optics has been a valuable forum for scientists, engineers, manufacturers and the business community to exchange and discuss techno-economic advances in the field. This will help in explaining the subject of optoelectronic devices and their use in integrated optics and fiber optic systems. The approach taken is to emphasize the physics that how devices work and how they can be (and have been) used in various applications as the field of optoelectronics has progressed from microphotonics to nanophotonics.
 
-* Tera-hertz sources , detection & Tera-Hertz propagation.
+ Tera-hertz sources , detection & Tera-Hertz propagation.
 
 •	Laser Physics and Nonlinear Optics
 •	Gas Lasers and Applications
@@ -16,7 +16,7 @@ This journal will give significant developments and in-depth surveys in the fiel
 •	Laser Materials, Fabrication and Characterization
 •	Laser material processing
 
-*Optical Communications
+Optical Communications
 
 •	Optical fiber communication
 •	Free-space optical communication
