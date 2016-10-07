@@ -1,6 +1,6 @@
 Integrated Optics and Lightwave : An International Journal ( OPTLJ )
 
-http://airccse.com/optlj/index.html
+"http://airccse.com/optlj/index.html":http://airccse.com/optlj/index.html
 Call for papers
 
 Innovations in optical fiber technology are revolutionizing world communications. Newlydeveloped Optical fibers and amplifiers allow direct transmission of high-speed signals over transcontinental distances without the need for electronic regeneration. Optical fibers find new applications in data processing. The impact of fiber materials, devices and systems on communications in the coming decades will create an abundance of primary  literature and the need for up-to-date reviews.
