@@ -35,10 +35,10 @@ Important Dates
 
 
 
-    Submission Deadline   : January 07, 2017
-    Notification                   : February 10, 2017
-    Final Manuscript Due  : February 25, 2017
-    Publication date           : Determined by the Editor-in-Chief
+    <ul><li>Submission Deadline   : January 07, 2017</li>
+    <li>Notification                   : February 10, 2017</li>
+    <li>Final Manuscript Due  : February 25, 2017</li>
+    <li>Publication date           : Determined by the Editor-in-Chief</li></ul>
 
 
 
